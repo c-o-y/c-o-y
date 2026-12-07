@@ -13,3 +13,7 @@ I’m a Duke student interested in building software that works end to end, from
 | **Hangman · Introductory programming** | Built a Python game with random word selection, configurable difficulty, and a visual display of remaining guesses. |
 
 Amazonito was a team project with Sabina DiPietro, Pietro Ferraresi, Tuna Korkmaz, and Lara Terry. My role was carts and checkout.
+
+## Personal projects
+
+- [Scheduly (FindTime)](https://github.com/c-o-y/scheduly) — iOS scheduling prototype I built with [Avihan Jain](https://github.com/avihanjain). It finds openings using on-device calendar availability and drafts scheduling proposals in iMessage.
